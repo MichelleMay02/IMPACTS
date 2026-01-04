@@ -1,3 +1,4 @@
 [submodule "themes/split-theme"]
 	path = themes/split-theme
-	url = https://github.com/escalate/hugo-split-theme.git
+	url = https://github.com/tylerreckart/hugo-split-gallery
+
