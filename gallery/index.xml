@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Galleries on IMPACTS</title>
+    <link>http://localhost:1313/gallery/</link>
+    <description>Recent content in Galleries on IMPACTS</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <atom:link href="http://localhost:1313/gallery/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Map</title>
+      <link>http://localhost:1313/gallery/map/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/gallery/map/</guid>
+      <description>&lt;h2&gt;Ecosystem Changes&lt;/h2&gt;&#xA;&lt;p&gt;This section shows ecosystem changes in response to climate stressors.&lt;/p&gt;&#xA;  &lt;!-- RIGHT PANEL: Map --&gt;&#xA;  &lt;div style=&#34;flex:1; min-width:300px;&#34;&gt;&#xA;    &lt;img src=&#34;http://localhost:1313/images/map.jpg&#34; style=&#34;width:100%; border-radius:10px;&#34;&gt;&#xA;  &lt;/div&gt;&#xA;&lt;/section&gt;</description>
+    </item>
+    <item>
+      <title>Observed Impacts</title>
+      <link>http://localhost:1313/gallery/impacts/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/gallery/impacts/</guid>
+      <description>&lt;p&gt;This section shows field data&lt;/p&gt;&#xA;&lt;p&gt;Text goes here on the left, with images on the right. You can add multiple images in the &lt;code&gt;static/images/&lt;/code&gt; folder and swap the &lt;code&gt;file&lt;/code&gt; field to show different images.&lt;/p&gt;&#xA;&lt;!-- RIGHT PANEL: Google Sheet --&gt;&#xA;&lt;iframe src=&#34;https://docs.google.com/spreadsheets/d/e/2PACX-1vRhgukZsxA1INf7plnLkZQ2PPJd2f7lqcPyxTkQkxilar3X0p-_0GBWpCXPD0MzEPfJnLiDIQBn3EWd/pubhtml?gid=0&amp;single=true&#34; &#xA;        width=&#34;100%&#34; height=&#34;1000&#34;&gt;&lt;/iframe&gt;</description>
+    </item>
+    <item>
+      <title>Phytoplankton Data</title>
+      <link>http://localhost:1313/gallery/data/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/gallery/data/</guid>
+      <description>&lt;h1 id=&#34;phytoplankton-data&#34;&gt;Phytoplankton Data&lt;/h1&gt;&#xA;&lt;p&gt;Here we present climate data collected over the past 10 years.&lt;br&gt;&#xA;The left panel below shows a photo gallery, and the right panel displays a static map image.&lt;/p&gt;&#xA;&lt;h3 id=&#34;observations&#34;&gt;Observations&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Phytoplankton blooms have increased in frequency.&lt;/li&gt;&#xA;&lt;li&gt;Water quality measurements show seasonal variability.&lt;/li&gt;&#xA;&lt;li&gt;Changes correlate with temperature and nutrient levels.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;photo-gallery&#34;&gt;Photo Gallery&lt;/h3&gt;&#xA;&lt;p&gt;&lt;img src=&#34;http://localhost:1313/images/photo1.jpg&#34; alt=&#34;Photo 1&#34;&gt;&#xA;&lt;img src=&#34;http://localhost:1313/images/photo2.jpg&#34; alt=&#34;Photo 2&#34;&gt;&#xA;&lt;img src=&#34;http://localhost:1313/images/photo3.jpg&#34; alt=&#34;Photo 3&#34;&gt;&#xA;&lt;img src=&#34;http://localhost:1313/images/photo4.jpg&#34; alt=&#34;Photo 4&#34;&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
