@@ -1,0 +1,28 @@
+baseURL = "http://localhost:1313/"
+languageCode = "en-us"
+title = "IMPACTS"
+theme = "split-theme"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+[[menu.main]]
+name = "Home"
+url = "/"
+weight = 1
+
+[[menu.main]]
+name = "Observed Impacts"
+url = "/gallery/impacts/"
+weight = 2
+
+[[menu.main]]
+name = "Data"
+url = "/gallery/Data/"
+weight = 3
+
+[[menu.main]]
+name = "Map"
+url = "/gallery/map/"
+weight = 4
